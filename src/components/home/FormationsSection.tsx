@@ -74,7 +74,7 @@ export default function FormationsSection() {
               onMouseLeave={(e) => { (e.currentTarget as HTMLElement).style.paddingLeft = '0' }}
             >
               <div className="flex items-center gap-8">
-                <span className="label" style={{ color: 'rgba(240,240,250,0.2)', minWidth: '2ch' }}>
+                <span className="label" style={{ color: 'rgba(240,240,250,1)', minWidth: '2ch' }}>
                   {String(i + 1).padStart(2, '0')}
                 </span>
                 <div>
@@ -86,7 +86,7 @@ export default function FormationsSection() {
                   </h3>
                   <p
                     className="text-sm"
-                    style={{ color: 'rgba(240,240,250,0.35)', fontFamily: 'var(--font-body)', maxWidth: '480px' }}
+                    style={{ color: '#F97316', fontFamily: 'var(--font-body)', maxWidth: '480px' }}
                   >
                     {f.description}
                   </p>
